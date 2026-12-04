@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>María Bencomo — Desarrolladora de Software</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ovo&family=Parisienne&family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/00-variables.css">
+<link rel="stylesheet" href="assets/css/01-base.css">
+<link rel="stylesheet" href="assets/css/02-hero.css">
+<link rel="stylesheet" href="assets/css/03-sections.css">
+<link rel="stylesheet" href="assets/css/04-responsive.css">
+</head>
+<body>
+
+<!-- decorative bubbles -->
+<div class="bubble bubble-hero-one"></div>
+<div class="bubble bubble-hero-two"></div>
+<div class="bubble bubble-hero-three"></div>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <nav aria-label="Navegación principal">
+      <a href="#inicio" class="logo">María Bencomo</a>
+      <div class="nav-links">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre Mí</a>
+        <a href="#consultora-ia" data-i18n="nav.ai">IA</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#proceso" data-i18n="nav.process">Proceso</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#proyectos-datos" data-i18n="nav.data">Datos</a>
+        <a href="#certificados" data-i18n="nav.certificates">Certificados</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </div>
+      <div class="nav-cta">
+        <div class="nav-actions">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar idioma">EN</button>
+          <a href="#contacto" class="btn btn-primary" data-i18n="nav.contactButton">Contactar</a>
+        </div>
+      </div>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" data-i18n="nav.home">Inicio</a>
+  <a href="#sobre-mi" data-i18n="nav.about">Sobre Mí</a>
+  <a href="#consultora-ia" data-i18n="nav.ai">IA</a>
+  <a href="#servicios" data-i18n="nav.services">Servicios</a>
+  <a href="#proceso" data-i18n="nav.process">Proceso</a>
+  <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+  <a href="#proyectos-datos" data-i18n="nav.data">Datos</a>
+  <a href="#certificados" data-i18n="nav.certificates">Certificados</a>
+  <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero wrap" id="inicio">
+  <div class="hero-copy">
+    <span class="eyebrow" data-i18n="hero.eyebrow">Software Developer · Ingeniería Informática</span>
+    <h1 data-i18n="hero.title">Creo <span class="script">experiencias digitales</span> útiles, ordenadas y que realmente responden a la necesidad.</h1>
+    <p class="lead" data-i18n="hero.lead">Soy desarrolladora con enfoque en frontend, backend y bases de datos. Me gusta construir soluciones claras, sostenibles y con buen detalle, pensando siempre en la parte técnica y en la experiencia real de quien las usa.</p>
+    <div class="hero-btns">
+      <a href="#proyectos" class="btn btn-primary" data-i18n="hero.primaryBtn">Ver Proyectos</a>
+      <a href="#sobre-mi" class="btn btn-ghost" data-i18n="hero.secondaryBtn">Sobre Mí</a>
+    </div>
+    <div class="avail"><span class="dot"></span> <span data-i18n="hero.availability">Disponible para nuevos proyectos</span></div>
+    <div class="hero-index" aria-label="Índice rápido">
+      <span class="mini-label" data-i18n="hero.indexLabel">Índice rápido</span>
+      <div class="index-pills">
+        <a href="#consultora-ia" data-i18n="hero.indexAi">IA</a>
+        <a href="#proyectos-datos" data-i18n="hero.indexData">Datos</a>
+        <a href="#certificados" data-i18n="hero.indexCerts">Certificados</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-photo-frame"></div>
+    <div class="focus-card">
+      <h3>Áreas de enfoque</h3>
+      <ul>
+        <li><span class="ic">✦</span> Desarrollo Frontend — React, JavaScript, HTML/CSS</li>
+        <li><span class="ic">✦</span> Backend & APIs — Python, Flask</li>
+        <li><span class="ic">✦</span> Bases de Datos Relacionales — MySQL, PostgreSQL, SQL</li>
+        <li><span class="ic">✦</span> Arquitectura & Lógica de Software</li>
+      </ul>
+    </div>
+    <div class="badge-exp">
+      <span class="num">B2</span>
+      <span class="lbl">Inglés técnico</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="sobre-mi">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow">Sobre mí</span>
+      <h2 class="about-title">De la <span class="script">operación</span> al código.</h2>
+    </div>
+    <div class="about-text reveal">
+      <p>Soy especialista en Informática y Administración y, actualmente, estoy cursando Ingeniería en Informática. Mi camino no comenzó frente a un editor de código, sino trabajando con procesos y operaciones en entornos gubernamentales y financieros. Esa base me ayudó a desarrollar una forma de programar más ordenada, más práctica y más centrada en la utilidad real de cada solución.</p>
+      <p>También soy autodidacta, y aprendí Full Stack y UX/UI de forma constante en la práctica. Tengo una especialización en Ciencia de Datos y manejo herramientas como JavaScript, HTML, CSS, Python y Figma. Me gusta resolver problemas de estructura, datos y flujo de trabajo con criterio y atención al detalle.</p>
+      <p class="fun-note">Cuando no estoy programando, probablemente esté con café cerca del teclado, música de fondo y una gata revisando todo desde la esquina.</p>
+      <div class="stats">
+        <div class="stat"><div class="n">+35%</div><div class="l">Satisfacción de usuario</div></div>
+        <div class="stat"><div class="n">100%</div><div class="l">Precisión en gestión financiera</div></div>
+        <div class="stat"><div class="n">B2</div><div class="l">Inglés conversacional y técnico</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="proyectos">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow">Portafolio</span>
+        <h2>Proyectos y Casos de Estudio</h2>
+      </div>
+      <a href="#" class="view-all">Ver todos los proyectos →</a>
+    </div>
+    <div class="proj-grid">
+      <article class="proj-card reveal">
+        <div class="proj-thumb t1">{ }</div>
+        <div class="proj-body">
+          <div class="role">Full Stack</div>
+          <h3>Sistema de Gestión Documental</h3>
+          <p>Plataforma para digitalizar y organizar flujos de documentos internos, reduciendo tiempo de búsqueda y errores manuales.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Python</span><span class="tag">PostgreSQL</span></div>
+          <div class="proj-links">
+            <a href="#" class="icon-btn" aria-label="Repositorio">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.66.42.36.78 1.07.78 2.15v3.19c0 .3.21.66.79.55C20.21 21.38 23.5 17.07 23.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+            </a>
+            <a href="#" class="icon-btn" aria-label="Demo en vivo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v7H3V3h7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-thumb t2">{ }</div>
+        <div class="proj-body">
+          <div class="role">Backend & Datos</div>
+          <h3>Dashboard de Analítica Financiera</h3>
+          <p>Panel para visualizar cuentas por cobrar/pagar en tiempo real, inspirado en procesos reales de control financiero.</p>
+          <div class="tags"><span class="tag">Flask</span><span class="tag">SQL</span><span class="tag">JavaScript</span></div>
+          <div class="proj-links">
+            <a href="#" class="icon-btn" aria-label="Repositorio">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.66.42.36.78 1.07.78 2.15v3.19c0 .3.21.66.79.55C20.21 21.38 23.5 17.07 23.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+            </a>
+            <a href="#" class="icon-btn" aria-label="Demo en vivo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v7H3V3h7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-thumb t3">{ }</div>
+        <div class="proj-body">
+          <div class="role">Frontend & UX</div>
+          <h3>App de Seguimiento de Tareas</h3>
+          <p>Interfaz limpia e intuitiva para organizar flujos de trabajo diarios, con foco en usabilidad y microinteracciones.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Figma</span><span class="tag">CSS3</span></div>
+          <div class="proj-links">
+            <a href="#" class="icon-btn" aria-label="Repositorio">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.66.42.36.78 1.07.78 2.15v3.19c0 .3.21.66.79.55C20.21 21.38 23.5 17.07 23.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+            </a>
+            <a href="#" class="icon-btn" aria-label="Demo en vivo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v7H3V3h7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- IA CONSULTING -->
+<section class="ai-section" id="consultora-ia">
+  <div class="wrap ai-grid">
+    <div class="ai-copy reveal">
+      <span class="eyebrow" data-i18n="ai.eyebrow">Consultora de IA</span>
+      <h2 data-i18n="ai.title">Estoy construyendo mi camino en inteligencia artificial con enfoque práctico.</h2>
+      <p data-i18n="ai.text1">Estoy explorando la inteligencia artificial, la automatización y las herramientas de análisis con una mirada muy práctica: mejorar procesos, apoyar decisiones y ahorrar tiempo en tareas repetitivas.</p>
+      <p data-i18n="ai.text2">Lo que más me interesa es conectar la IA con la lógica de negocio, la limpieza de datos y la organización de la información para crear soluciones útiles, claras y sostenibles.</p>
+      <ul class="ai-list">
+        <li data-i18n="ai.list1">Prompting y automatización de tareas repetitivas.</li>
+        <li data-i18n="ai.list2">Uso de IA para análisis, clasificación y organización de datos.</li>
+        <li data-i18n="ai.list3">Exploración de workflows con IA aplicada a procesos reales.</li>
+      </ul>
+    </div>
+    <div class="ai-panel reveal">
+      <div class="ai-orb"></div>
+      <div class="ai-card">
+        <span class="eyebrow" data-i18n="ai.focusEyebrow">Enfoque actual</span>
+        <h3 data-i18n="ai.focusTitle">IA aplicada a procesos y productividad</h3>
+        <p data-i18n="ai.focusText">Estoy aprendiendo a usar la IA como una herramienta práctica para ordenar información, automatizar tareas y apoyar decisiones con más claridad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools-section" id="herramientas">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow">Herramientas & Workflow</span>
+        <h2>Herramientas que uso para crear, organizar y automatizar.</h2>
+      </div>
+    </div>
+    <div class="tools-cloud reveal" aria-label="Nube de herramientas">
+      <span class="tool-bubble bubble-one">Figma</span>
+      <span class="tool-bubble bubble-two">Git</span>
+      <span class="tool-bubble bubble-three">GitHub</span>
+      <span class="tool-bubble bubble-four">n8n</span>
+      <span class="tool-bubble bubble-five">LLMs</span>
+      <span class="tool-bubble bubble-six">Excel</span>
+      <span class="tool-bubble bubble-seven">Office</span>
+      <span class="tool-bubble bubble-eight">MySQL</span>
+      <span class="tool-bubble bubble-nine">PostgreSQL</span>
+      <span class="tool-bubble bubble-ten">Gemini</span>
+      <span class="tool-bubble bubble-eleven">Claude</span>
+      <span class="tool-bubble bubble-twelve">DeepSeek</span>
+      <span class="tool-bubble bubble-thirteen">Prompting</span>
+      <span class="tool-bubble bubble-fourteen">Automatización</span>
+      <span class="tool-bubble bubble-fifteen">Bases de datos</span>
+      <span class="tool-bubble bubble-sixteen">SQL</span>
+    </div>
+    <div class="tools-summary reveal">
+      <p>Me enfoco en crear prompts claros, reutilizables y bien estructurados, mantener una documentación ordenada y trabajar con automatizaciones y análisis de datos sin perder claridad ni propósito.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DATA PROJECTS -->
+<section class="data-projects" id="proyectos-datos">
+  <div class="wrap">
+    <div class="data-intro reveal">
+      <div>
+        <span class="eyebrow">Análisis de datos & Data Entry</span>
+        <h2>Datos limpios para tomar mejores decisiones.</h2>
+      </div>
+      <div class="data-intro-copy">
+        <p>Combino precisión administrativa, Python y bases de datos para transformar información desordenada en datos confiables y útiles.</p>
+        <p>Mi trabajo va más allá de introducir datos: reviso inconsistencias, estandarizo formatos, documento criterios y preparo la información para que pueda analizarse con claridad.</p>
+      </div>
+    </div>
+    <div class="data-method reveal">
+      <span class="method-step"><strong>01</strong> Recolección</span>
+      <span class="method-step"><strong>02</strong> Limpieza</span>
+      <span class="method-step"><strong>03</strong> Validación</span>
+      <span class="method-step"><strong>04</strong> Estructuración</span>
+    </div>
+    <div class="data-grid">
+      <article class="data-card reveal">
+        <div class="data-card-number">01</div>
+        <div class="role">Python & Calidad de datos</div>
+        <h3>Limpieza y normalización de registros</h3>
+        <p>Reviso registros para detectar duplicados, valores faltantes y formatos inconsistentes antes de consolidar la información y dejarla lista para trabajar.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Excel</span></div>
+      </article>
+      <article class="data-card reveal">
+        <div class="data-card-number">02</div>
+        <div class="role">SQL & Bases de datos</div>
+        <h3>Organización de inventarios y catálogos</h3>
+        <p>Diseño tablas y consultas para centralizar catálogos, relacionar registros y facilitar búsquedas, seguimientos y reportes más útiles.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span></div>
+      </article>
+      <article class="data-card reveal">
+        <div class="data-card-number">03</div>
+        <div class="role">Reportes & Control</div>
+        <h3>Consolidación de información financiera</h3>
+        <p>Unifico y reviso datos administrativos para generar reportes más consistentes y útiles sobre cuentas, operaciones y resultados.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Google Sheets</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="certificates" id="certificados">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow" data-i18n="cert.eyebrow">Certificaciones & Aprendizaje</span>
+        <h2 data-i18n="cert.title">Credenciales y formación continua</h2>
+      </div>
+    </div>
+    <div class="cert-carousel reveal">
+      <div class="carousel-ring" aria-label="Carrusel de certificados">
+        <div class="cert-item item-1">
+          <div class="cert-thumb empty-thumb">Certificado</div>
+          <span>Curso 01</span>
+        </div>
+        <div class="cert-item item-2">
+          <div class="cert-thumb empty-thumb">Certificado</div>
+          <span>Curso 02</span>
+        </div>
+        <div class="cert-item item-3">
+          <div class="cert-thumb empty-thumb">Certificado</div>
+          <span>Curso 03</span>
+        </div>
+        <div class="cert-item item-4">
+          <div class="cert-thumb empty-thumb">Certificado</div>
+          <span>Curso 04</span>
+        </div>
+        <div class="cert-item item-5">
+          <div class="cert-thumb empty-thumb">Certificado</div>
+          <span>Curso 05</span>
+        </div>
+      </div>
+      <p class="cert-note" data-i18n="cert.note">Aquí irán las imágenes de certificados y credenciales relevantes cuando las suba.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="kicker-row reveal services-kicker">
+      <div>
+        <span class="eyebrow">Servicios & Stack</span>
+        <h2>Soluciones de Software de Extremo a Extremo</h2>
+      </div>
+    </div>
+    <div class="serv-grid">
+      <article class="serv-card reveal">
+        <div class="serv-ic">⌘</div>
+        <h3>Desarrollo Frontend</h3>
+        <p>Interfaces responsivas, dinámicas y bien estructuradas con React, JavaScript, HTML5 y CSS3.</p>
+      </article>
+      <article class="serv-card reveal">
+        <div class="serv-ic">⚙</div>
+        <h3>Backend & APIs</h3>
+        <p>Lógica de servidor y servicios web eficientes construidos con Python y Flask.</p>
+      </article>
+      <article class="serv-card reveal">
+        <div class="serv-ic">⌗</div>
+        <h3>Bases de Datos</h3>
+        <p>Diseño, modelado y gestión de bases de datos relacionales con MySQL y PostgreSQL.</p>
+      </article>
+      <article class="serv-card reveal">
+        <div class="serv-ic">✎</div>
+        <h3>Lógica & Arquitectura</h3>
+        <p>Análisis de requerimientos y estructuración de proyectos de software optimizados.</p>
+      </article>
+    </div>
+
+    <div class="tools-title">Herramientas que uso</div>
+    <div class="tools-grid reveal">
+      <div class="tool-chip"><span class="tool-dot"></span>React</div>
+      <div class="tool-chip"><span class="tool-dot"></span>JavaScript</div>
+      <div class="tool-chip"><span class="tool-dot"></span>HTML5</div>
+      <div class="tool-chip"><span class="tool-dot"></span>CSS3</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Python</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Flask</div>
+      <div class="tool-chip"><span class="tool-dot"></span>MySQL</div>
+      <div class="tool-chip"><span class="tool-dot"></span>PostgreSQL</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Figma</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Git & GitHub</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="proceso">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow">Cómo trabajo</span>
+        <h2>Enfoque Estructurado para el Desarrollo</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <div class="snum">01</div>
+        <h3>Análisis de Requerimientos</h3>
+        <p>Comprender la necesidad real y definir el alcance del sistema.</p>
+      </article>
+      <article class="step reveal">
+        <div class="snum">02</div>
+        <h3>Arquitectura & Datos</h3>
+        <p>Diseñar el esquema de base de datos y la estructura del código.</p>
+      </article>
+      <article class="step reveal">
+        <div class="snum">03</div>
+        <h3>Desarrollo & Codificación</h3>
+        <p>Escribir código limpio, modular y mantenible.</p>
+      </article>
+      <article class="step reveal">
+        <div class="snum">04</div>
+        <h3>Pruebas & Optimización</h3>
+        <p>Validar funcionalidades, corregir errores y optimizar rendimiento.</p>
+      </article>
+      <article class="step reveal">
+        <div class="snum">05</div>
+        <h3>Despliegue & Entrega</h3>
+        <p>Publicación de la aplicación junto con documentación clara.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / ACHIEVEMENTS -->
+<section class="experience">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow">Trayectoria</span>
+        <h2>Experiencia & Logros</h2>
+      </div>
+    </div>
+    <div class="exp-list">
+      <article class="exp-item reveal">
+        <div class="exp-period">Dic 2020 – Ene 2022</div>
+        <div>
+          <div class="exp-role">Jefe de Teleoperadores / Coordinadora IT</div>
+          <div class="exp-org">Banco Agrícola de Venezuela</div>
+          <ul>
+            <li>Lideré equipos en entornos de alta demanda, logrando un incremento del 35% en la satisfacción del usuario.</li>
+            <li>Administré sistemas de teleproceso y protocolos de atención tecnológica masiva, colaborando de cerca con los equipos de desarrollo en la mejora continua de procesos internos.</li>
+            <li>Gestioné incidencias críticas en servidores y sistemas de comunicación bancaria.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="exp-item reveal">
+        <div class="exp-period">Feb 2022 – Ago 2024</div>
+        <div>
+          <div class="exp-role">Asistente Administrativo</div>
+          <div class="exp-org">Freelancer</div>
+          <ul>
+            <li>Análisis de estados financieros y control de cuentas por cobrar/pagar con 100% de precisión.</li>
+            <li>Automatización de reportes ejecutivos utilizando herramientas de Google Cloud/Workspace.</li>
+            <li>Soporte técnico preventivo y correctivo, asegurando la operatividad de equipos y redes locales.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="exp-item reveal">
+        <div class="exp-period">1 año</div>
+        <div>
+          <div class="exp-role">Asistente de Presidencia</div>
+          <div class="exp-org">FONDAS — Fondo para el Desarrollo Agrario Socialista</div>
+          <ul>
+            <li>Gestión estratégica de la agenda de Presidencia y enlace directo con direcciones generales e instituciones del Estado.</li>
+            <li>Supervisión y redacción de informes técnicos, gestión de documentos de alta confidencialidad.</li>
+            <li>Optimización de procesos internos mediante la digitalización de archivos y mejora de la comunicación institucional.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="achieve-grid">
+      <div class="achieve reveal">
+        <div class="n">+35%</div>
+        <p>Incremento en satisfacción del usuario liderando equipos en entornos de alta demanda.</p>
+      </div>
+      <div class="achieve reveal">
+        <div class="n">100%</div>
+        <p>Precisión en el control de cuentas por cobrar/pagar y análisis de estados financieros.</p>
+      </div>
+      <div class="achieve reveal">
+        <div class="n">3</div>
+        <p>Organizaciones en sectores gubernamental y financiero donde apliqué tecnología para optimizar procesos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div class="bubble contact-bubble"></div>
+      <div>
+        <span class="eyebrow contact-eyebrow">Contacto</span>
+        <h2 data-i18n="contact.title">¿Tienes un proyecto o propuesta en mente?</h2>
+        <p class="lead" data-i18n="contact.lead">Escríbeme y hablamos sobre cómo puedo ayudarte a construirlo con claridad, orden y buen código.</p>
+        <div class="contact-info">
+          <a href="mailto:maribenben254@gmail.com">✉ maribenben254@gmail.com</a>
+          <a href="tel:+584242838599">☎ +58 424-2838599</a>
+          <a href="#">📍 Caracas, Venezuela</a>
+        </div>
+        <div class="social-row">
+          <a href="#" aria-label="GitHub">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.27 5.66.42.36.78 1.07.78 2.15v3.19c0 .3.21.66.79.55C20.21 21.38 23.5 17.07 23.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.94 6 2.5 6S0 4.88 0 3.5 1.06 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.5V23h-4.5V8.25zM8.5 8.25h4.3v2.02h.06c.6-1.13 2.06-2.32 4.25-2.32 4.54 0 5.38 2.99 5.38 6.88V23h-4.5v-6.35c0-1.51-.03-3.46-2.11-3.46-2.11 0-2.44 1.65-2.44 3.35V23h-4.5V8.25z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="form" id="contactForm">
+        <input type="text" data-i18n-placeholder="contact.name" placeholder="Tu nombre" required>
+        <input type="email" data-i18n-placeholder="contact.email" placeholder="Tu correo" required>
+        <textarea data-i18n-placeholder="contact.message" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+        <button type="submit" class="btn btn-primary" data-i18n="contact.submit">Enviar Mensaje</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#inicio" class="logo">María Bencomo</a>
+        <p class="footer-description" data-i18n="footer.role">Desarrolladora de Software · Estudiante de Ingeniería Informática</p>
+      </div>
+      <div class="foot-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#proyectos-datos">Datos</a>
+        <a href="#servicios">Servicios</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 María Bencomo. Todos los derechos reservados.</span>
+      <span>Diseñado con estructura, lógica y un poco de cafeína.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
+

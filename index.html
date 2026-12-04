@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>María de los Ángeles Bencomo — Ingeniería, Administración y Datos</title>
+<meta name="description" content="Portafolio de María de los Ángeles Bencomo, estudiante de Ingeniería Informática, TSU en Administración y especialista en datos y automatización.">
+<meta name="theme-color" content="#24333d">
+<meta property="og:title" content="María de los Ángeles Bencomo — Ingeniería, Administración y Datos">
+<meta property="og:description" content="Frontend, backend, bases de datos y soluciones a medida.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ovo&family=Parisienne&family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+<header id="siteHeader">
+  <div class="wrap">
+    <nav aria-label="Navegación principal">
+      <a href="#inicio" class="logo" aria-label="María Bencomo — inicio">María Bencomo</a>
+      <div class="nav-links">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre Mí</a>
+        <a href="#ia" data-i18n="nav.ai">IA</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#proceso" data-i18n="nav.process">Proceso</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#datos" data-i18n="nav.data">Datos</a>
+        <a href="#certificados" data-i18n="nav.certificates">Certificados</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </div>
+      <div class="nav-cta">
+        <div class="nav-actions">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar idioma">EN</button>
+          <a href="#contacto" class="btn btn-primary" data-i18n="nav.contactButton">Contactar</a>
+        </div>
+      </div>
+      <div class="burger" id="burger" role="button" tabindex="0" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" data-i18n="nav.home">Inicio</a>
+  <a href="#sobre-mi" data-i18n="nav.about">Sobre Mí</a>
+  <a href="#ia" data-i18n="nav.ai">IA</a>
+  <a href="#servicios" data-i18n="nav.services">Servicios</a>
+  <a href="#proceso" data-i18n="nav.process">Proceso</a>
+  <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+  <a href="#datos" data-i18n="nav.data">Datos</a>
+  <a href="#certificados" data-i18n="nav.certificates">Certificados</a>
+  <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+  <button class="lang-toggle mobile-lang-toggle" id="mobileLangToggle" type="button" aria-label="Cambiar idioma">EN</button>
+</div>
+
+<main id="main-content">
+<section class="hero wrap" id="inicio">
+  <div class="hero-copy">
+    <span class="eyebrow" data-i18n="hero.eyebrow">TSU en Administración · Ingeniería Informática en curso</span>
+    <h1 data-i18n="hero.title"><span class="hero-name-intro">Hola, soy</span><span class="hero-name">María de los Ángeles Bencomo</span></h1>
+    <p class="lead" data-i18n="hero.lead">Transformo procesos complejos en soluciones digitales eficientes, uniendo la visión estratégica de los negocios con el desarrollo web y el análisis de datos.</p>
+    <div class="hero-btns">
+      <a href="#proyectos" class="btn btn-primary" data-i18n="hero.primaryBtn">Ver Proyectos</a>
+      <a href="#sobre-mi" class="btn btn-ghost" data-i18n="hero.secondaryBtn">Sobre Mí</a>
+    </div>
+    <div class="avail"><span class="dot"></span> <span data-i18n="hero.availability">Disponible para nuevos proyectos</span></div>
+    <div class="hero-index" aria-label="Índice rápido">
+      <span class="mini-label" data-i18n="hero.indexLabel">Índice rápido</span>
+      <div class="index-pills">
+        <a href="#ia" data-i18n="hero.indexAi">IA</a>
+        <a href="#datos" data-i18n="hero.indexData">Datos</a>
+        <a href="#certificados" data-i18n="hero.indexCerts">Certificados</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-visual-container">
+      <div class="bubble bubble-hero-one"></div>
+      <div class="bubble bubble-hero-two"></div>
+      <div class="bubble bubble-hero-three"></div>
+
+      <div class="badge-floating">
+        <span class="badge-level">C1</span>
+        <span class="badge-text">English Advanced</span>
+      </div>
+
+      <div class="hero-card">
+        <div class="card-avatar">
+          <span class="initials">MB</span>
+        </div>
+
+        <div class="card-body">
+          <h3 class="card-title">Áreas de enfoque</h3>
+
+          <ul class="focus-list">
+            <li><strong>Desarrollo Frontend:</strong> React, JavaScript, HTML5/CSS3</li>
+            <li><strong>Backend &amp; APIs:</strong> Python, Flask</li>
+            <li><strong>Bases de Datos &amp; Data:</strong> MySQL, PostgreSQL, SQL, Pandas</li>
+            <li><strong>Arquitectura:</strong> Lógica de software &amp; soluciones a medida</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about seccion-contenedor" id="sobre-mi">
+  <div class="wrap">
+    <span class="etiqueta-superior" data-i18n="about.label">Sobre mí</span>
+    <h2 class="titulo-seccion" data-i18n="about.title">Perfil técnico, analítico y orientado a resultados</h2>
+
+    <div class="bento-grid">
+      <article class="bento-card bento-grande reveal">
+        <h3 data-i18n="about.formTitle">Formación y enfoque multidisciplinario</h3>
+        <p data-i18n="about.text">Soy María de los Ángeles Bencomo, egresada de TSU en Administración y estudiante de Ingeniería Informática en el ISUM. Mi formación administrativa y mi experiencia operativa me permiten abordar la programación con una visión estratégica: reducir errores, ordenar procesos y crear soluciones digitales eficientes y escalables.</p>
+        <div class="chips-grupo">
+          <span class="chip" data-i18n="about.chip1">Ingeniería Informática (ISUM — En curso)</span>
+          <span class="chip" data-i18n="about.chip2">TSU en Administración</span>
+          <span class="chip" data-i18n="about.chip3">Becaria — Ciencia de Datos Oracle + Alura Latam</span>
+          <span class="chip" data-i18n="about.chip4">Inglés C1 Advanced</span>
+        </div>
+      </article>
+
+      <article class="bento-card reveal">
+        <h3 data-i18n="about.keyTitle">Gestión &amp; Estrategia</h3>
+        <ul class="lista-timeline">
+          <li><strong data-i18n="about.exp1Title">Reportes y control financiero</strong><span data-i18n="about.exp1Text">Conciliaciones, cuentas por pagar/cobrar y organización de documentación crítica.</span></li>
+          <li><strong data-i18n="about.exp2Title">Liderazgo operativo</strong><span data-i18n="about.exp2Text">Supervisión de equipos, atención al cliente y cumplimiento de métricas bancarias.</span></li>
+          <li><strong data-i18n="about.exp3Title">Gestión ejecutiva</strong><span data-i18n="about.exp3Text">Coordinación con clientes, proveedores y productores, con manejo de archivos confidenciales.</span></li>
+        </ul>
+      </article>
+
+      <article class="bento-card reveal">
+        <h3 data-i18n="about.techTitle">Ingeniería &amp; Código</h3>
+        <div class="chips-grupo">
+          <span class="chip">HTML5 &amp; CSS3</span><span class="chip">JavaScript</span><span class="chip">Python</span>
+          <span class="chip">Lenguaje C</span><span class="chip">SQL &amp; Supabase</span><span class="chip">Pandas</span>
+          <span class="chip">Excel avanzado</span><span class="chip">Google Workspace</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="seccion-portafolio">
+  <span class="subtitulo-rosa" data-i18n="portfolio.label">Portafolio</span>
+  <h2 class="titulo-serif" data-i18n="portfolio.title">Proyectos y casos de estudio</h2>
+  <p class="descripcion-seccion" data-i18n="portfolio.desc">Selecciona cualquier proyecto para ver los detalles técnicos, el enlace al repositorio y su galería de capturas.</p>
+
+  <div class="filtros-barra">
+    <button class="btn-tab activo" type="button" data-filtro="todos" data-i18n="filter.all">Todos (9)</button>
+    <button class="btn-tab" type="button" data-filtro="frontend" data-i18n="filter.frontend">Frontend &amp; Full-Stack (3)</button>
+    <button class="btn-tab" type="button" data-filtro="datos" data-i18n="filter.data">Ciencia de Datos &amp; ETL (3)</button>
+    <button class="btn-tab" type="button" data-filtro="sistemas" data-i18n="filter.systems">Sistemas &amp; Bases de Datos (3)</button>
+  </div>
+
+  <div class="proyectos-grid" id="grid-proyectos"></div>
+</section>
+
+<section id="proyectos-data-entry" class="seccion-portafolio">
+  <span class="subtitulo-rosa" data-i18n="data.label">Data Entry especializado</span>
+  <h2 class="titulo-serif" data-i18n="data.title">Proyectos de Data Entry y Automatización</h2>
+  <p class="descripcion-seccion" data-i18n="data.desc">Casos prácticos donde backend, Python y bases de datos se integran para limpiar, validar y automatizar información.</p>
+
+  <div class="proyectos-grid">
+    <article class="card-proyecto data-entry-card reveal">
+      <div>
+        <div class="card-proyecto-top"><span class="badge-rosa">Python &amp; Calidad de datos</span><span class="estado-wip">Completado</span></div>
+        <h3>Limpieza y normalización de datasets</h3>
+        <p>Auditoría y depuración de archivos CSV/Excel con detección de duplicados, valores nulos, inconsistencias y formatos no estandarizados.</p>
+      </div>
+      <div class="chips-lista">
+        <span class="chip-tech">Python</span><span class="chip-tech">Pandas</span><span class="chip-tech">SQL</span><span class="chip-tech">CSV/Excel</span>
+      </div>
+    </article>
+
+    <article class="card-proyecto data-entry-card reveal">
+      <div>
+        <div class="card-proyecto-top"><span class="badge-rosa">ETL &amp; Migración</span><span class="estado-wip">Completado</span></div>
+        <h3>Pipeline de migración relacional</h3>
+        <p>Extracción, transformación y carga de datos hacia PostgreSQL o MySQL con validación de tipos, integridad y control de errores.</p>
+      </div>
+      <div class="chips-lista">
+        <span class="chip-tech">Python</span><span class="chip-tech">Pandas</span><span class="chip-tech">SQL</span><span class="chip-tech">Automatización</span><span class="chip-tech">PostgreSQL</span>
+      </div>
+    </article>
+
+    <article class="card-proyecto data-entry-card reveal">
+      <div>
+        <div class="card-proyecto-top"><span class="badge-rosa">Automatización documental</span><span class="estado-wip">Work in Progress</span></div>
+        <h3>Clasificación y registro automatizado</h3>
+        <p>Flujo para recibir documentos, validar información, extraer metadatos y registrar resultados de forma ordenada en una base de datos.</p>
+      </div>
+      <div class="chips-lista">
+        <span class="chip-tech">Python</span><span class="chip-tech">Pandas</span><span class="chip-tech">SQL</span><span class="chip-tech">Automatización</span><span class="chip-tech">CSV/Excel</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="ai-section seccion-contenedor" id="ia">
+  <div class="wrap">
+    <span class="etiqueta-superior" data-i18n="ai.label">Inteligencia Artificial</span>
+    <h2 class="titulo-seccion" data-i18n="ai.title">Flujos potenciados con IA</h2>
+    <div class="grid-tres">
+      <article class="tarjeta-blanca reveal">
+        <h3>Automatización con LLMs</h3>
+        <p>Integración de flujos automatizados con n8n y modelos de lenguaje para clasificación, extracción y validación de información.</p>
+      </article>
+      <article class="tarjeta-blanca reveal">
+        <h3>Prototipado Ágil</h3>
+        <p>Uso estratégico de Gemini, DeepSeek y Stitch para acelerar arquitectura de interfaces y pruebas de concepto.</p>
+      </article>
+      <article class="tarjeta-blanca reveal">
+        <h3>Asistencia en Datos</h3>
+        <p>Optimización de consultas SQL, limpieza de datasets y generación de reportes analíticos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tools-section" id="herramientas">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow">Herramientas & Workflow</span>
+        <h2>Herramientas que uso para crear, organizar y automatizar.</h2>
+      </div>
+    </div>
+    <div class="skills-cloud reveal" id="skillsCloud" aria-label="Nube de herramientas">
+      <span class="skill-pill">Figma</span>
+      <span class="skill-pill">Git</span>
+      <span class="skill-pill">GitHub</span>
+      <span class="skill-pill">n8n</span>
+      <span class="skill-pill">LLMs</span>
+      <span class="skill-pill">Excel</span>
+      <span class="skill-pill">Office</span>
+      <span class="skill-pill">MySQL</span>
+      <span class="skill-pill">Bases de datos</span>
+      <span class="skill-pill">PostgreSQL</span>
+      <span class="skill-pill">SQL</span>
+      <span class="skill-pill">Gemini</span>
+      <span class="skill-pill">Claude</span>
+      <span class="skill-pill">DeepSeek</span>
+      <span class="skill-pill">Prompting</span>
+      <span class="skill-pill">Automatización</span>
+    </div>
+    <div class="tools-summary reveal">
+      <p>Me enfoco en crear prompts claros, reutilizables y bien estructurados, mantener una documentación ordenada y trabajar con automatizaciones y análisis de datos sin perder claridad ni propósito.</p>
+    </div>
+  </div>
+</section>
+
+<section class="data-projects seccion-contenedor" id="datos">
+  <div class="wrap">
+    <span class="etiqueta-superior">Data Entry especializado &amp; Ciencia de Datos</span>
+    <h2 class="titulo-seccion">Procesamiento, limpieza y estructuración de datos</h2>
+    <div class="grid-dos">
+      <article class="tarjeta-blanca reveal">
+        <h3>Procesamiento y Depuración</h3>
+        <p>Transformación de hojas de cálculo desordenadas y volúmenes masivos de información en tablas relacionales limpias, sin duplicados y listas para análisis.</p>
+      </article>
+      <article class="tarjeta-blanca reveal">
+        <h3>Extracción y Migración ETL</h3>
+        <p>Scripts personalizados en Python (Pandas) para migración directa entre CSV, Excel, JSON, MySQL y PostgreSQL con validación automática de tipos.</p>
+      </article>
+      <article class="tarjeta-blanca reveal"><h3>Procesamiento y datos</h3><p>Procesamiento, limpieza y estructuración de datos masivos con Python y SQL, transformando información compleja en bases de datos organizadas.</p></article>
+      <article class="tarjeta-blanca reveal"><h3>Automatización de datos</h3><p>Extracción, validación y migración de datos con Python (Pandas) y SQL, optimizando flujos de trabajo e integrando bases de datos limpias.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="certificados" class="seccion-portafolio">
+  <span class="subtitulo-rosa">Formación continua</span>
+  <h2 class="titulo-serif">Certificados y Diplomas</h2>
+
+  <div class="diplomas-carrusel">
+    <button class="nav-carrusel prev" id="diploma-prev" type="button" aria-label="Anterior">&#10094;</button>
+    <div class="diplomas-ventana">
+      <div class="diplomas-track" id="diplomas-track">
+        <article class="diploma-card"><div class="placeholder-imagen"><span class="icono-img">🖼️</span><strong>Insertar imagen</strong><small>diploma-1.jpg</small></div><div class="diploma-info"><span class="diploma-emisor">EF SET</span><h4>English Certificate — C1 Advanced</h4></div></article>
+        <article class="diploma-card"><div class="placeholder-imagen"><span class="icono-img">🖼️</span><strong>Insertar imagen</strong><small>diploma-2.jpg</small></div><div class="diploma-info"><span class="diploma-emisor">Platzi</span><h4>Curso Profesional de WordPress</h4></div></article>
+        <article class="diploma-card"><div class="placeholder-imagen"><span class="icono-img">🖼️</span><strong>Insertar imagen</strong><small>diploma-3.jpg</small></div><div class="diploma-info"><span class="diploma-emisor">Oracle &amp; Alura Latam</span><h4>Oracle Next Education — Programación</h4></div></article>
+        <article class="diploma-card"><div class="placeholder-imagen"><span class="icono-img">🖼️</span><strong>Insertar imagen</strong><small>diploma-4.jpg</small></div><div class="diploma-info"><span class="diploma-emisor">Alura Latam</span><h4>Python y Fundamentos de Datos</h4></div></article>
+        <article class="diploma-card"><div class="placeholder-imagen"><span class="icono-img">🖼️</span><strong>Insertar imagen</strong><small>diploma-5.jpg</small></div><div class="diploma-info"><span class="diploma-emisor">Microsoft Learn</span><h4>Programación Orientada a Objetos en C#</h4></div></article>
+        <article class="diploma-card"><div class="placeholder-imagen"><span class="icono-img">🖼️</span><strong>Insertar imagen</strong><small>diploma-6.jpg</small></div><div class="diploma-info"><span class="diploma-emisor">Automatización</span><h4>Flujos de Trabajo con n8n e IA</h4></div></article>
+      </div>
+    </div>
+    <button class="nav-carrusel next" id="diploma-next" type="button" aria-label="Siguiente">&#10095;</button>
+  </div>
+</section>
+
+<section class="services seccion-contenedor" id="servicios">
+  <div class="wrap">
+    <span class="etiqueta-superior" data-i18n="services.label">Servicios &amp; Stack</span>
+    <h2 class="titulo-seccion" data-i18n="services.title">Soluciones de software y datos de principio a fin</h2>
+    <div class="grid-cuatro">
+      <article class="tarjeta-blanca reveal"><h3>Desarrollo Frontend</h3><p>Interfaces limpias, responsivas y bien construidas con React, JavaScript, HTML5 y CSS3.</p></article>
+      <article class="tarjeta-blanca reveal"><h3>Backend y APIs</h3><p>Lógica de servidor y servicios web funcionales construidos con Python y Flask.</p></article>
+      <article class="tarjeta-blanca reveal"><h3>Bases de Datos y Datos</h3><p>Diseño, modelado, limpieza masiva y automatización ETL con MySQL, PostgreSQL y Pandas.</p></article>
+      <article class="tarjeta-blanca reveal"><h3>Lógica y Arquitectura</h3><p>Definición de requerimientos y estructura modular para proyectos ordenados y mantenibles.</p></article>
+    </div>
+    <div class="tools-title">Herramientas que uso</div>
+    <div class="tools-grid reveal">
+      <div class="tool-chip"><span class="tool-dot"></span>React</div><div class="tool-chip"><span class="tool-dot"></span>JavaScript</div>
+      <div class="tool-chip"><span class="tool-dot"></span>HTML5</div><div class="tool-chip"><span class="tool-dot"></span>CSS3</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Python</div><div class="tool-chip"><span class="tool-dot"></span>Flask</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Pandas</div><div class="tool-chip"><span class="tool-dot"></span>SQL</div>
+      <div class="tool-chip"><span class="tool-dot"></span>MySQL</div><div class="tool-chip"><span class="tool-dot"></span>PostgreSQL</div>
+      <div class="tool-chip"><span class="tool-dot"></span>Figma</div><div class="tool-chip"><span class="tool-dot"></span>Git &amp; GitHub</div>
+    </div>
+  </div>
+</section>
+
+<section class="process seccion-contenedor" id="proceso">
+  <div class="wrap">
+    <span class="etiqueta-superior" data-i18n="process.label">Metodología</span>
+    <h2 class="titulo-seccion" data-i18n="process.title">Cómo trabajo</h2>
+    <div class="grid-cuatro">
+      <article class="tarjeta-blanca reveal"><span class="numero-paso">01</span><h3>Análisis</h3><p>Comprensión del problema, levantamiento de requerimientos y estructura de datos.</p></article>
+      <article class="tarjeta-blanca reveal"><span class="numero-paso">02</span><h3>Diseño</h3><p>Prototipado en Figma y modelado relacional antes de escribir código.</p></article>
+      <article class="tarjeta-blanca reveal"><span class="numero-paso">03</span><h3>Desarrollo</h3><p>Construcción limpia, modular y documentada con control de versiones en Git.</p></article>
+      <article class="tarjeta-blanca reveal"><span class="numero-paso">04</span><h3>Entrega</h3><p>Pruebas funcionales, despliegue y documentación clara para el usuario final.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="experience">
+  <div class="wrap">
+    <div class="kicker-row reveal">
+      <div>
+        <span class="eyebrow">Trayectoria</span>
+        <h2>Experiencia & Logros</h2>
+      </div>
+    </div>
+    <div class="exp-list">
+      <article class="exp-item reveal">
+        <div class="exp-period" data-i18n="exp1.period">2022 – 2024</div>
+        <div>
+          <div class="exp-role" data-i18n="exp1.role">Asistente Administrativo — Freelance</div>
+          <div class="exp-org" data-i18n="exp1.org">Gestión administrativa y financiera</div>
+          <ul>
+            <li data-i18n="exp1.a">Elaboración de reportes financieros y conciliaciones operativas.</li>
+            <li data-i18n="exp1.b">Control de cuentas por pagar y por cobrar con seguimiento organizado.</li>
+            <li data-i18n="exp1.c">Estructuración de documentación crítica y archivos confidenciales.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="exp-item reveal">
+        <div class="exp-period" data-i18n="exp2.period">2020 – 2022</div>
+        <div>
+          <div class="exp-role" data-i18n="exp2.role">Jefe de Teleoperadores</div>
+          <div class="exp-org" data-i18n="exp2.org">Banco Agrícola de Venezuela</div>
+          <ul>
+            <li data-i18n="exp2.a">Liderazgo y supervisión de equipos de atención al cliente.</li>
+            <li data-i18n="exp2.b">Cumplimiento de métricas operativas bajo entornos bancarios exigentes.</li>
+            <li data-i18n="exp2.c">Coordinación de protocolos de atención y mejora continua del servicio.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="exp-item reveal">
+        <div class="exp-period" data-i18n="exp3.period">Experiencia reciente</div>
+        <div>
+          <div class="exp-role" data-i18n="exp3.role">Asistente de Presidencia</div>
+          <div class="exp-org" data-i18n="exp3.org">FONDAS — Fondo para el Desarrollo Agrario Socialista</div>
+          <ul>
+            <li data-i18n="exp3.a">Gestión ejecutiva y coordinación directa con clientes, proveedores y productores.</li>
+            <li data-i18n="exp3.b">Administración rigurosa de documentos institucionales confidenciales.</li>
+            <li data-i18n="exp3.c">Optimización de procesos internos mediante organización documental y digitalización.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="achieve-grid">
+      <div class="achieve reveal">
+        <div class="n">+35%</div>
+        <p>Incremento en satisfacción del usuario liderando equipos en entornos de alta demanda.</p>
+      </div>
+      <div class="achieve reveal">
+        <div class="n">100%</div>
+        <p>Precisión en el control de cuentas por cobrar/pagar y análisis de estados financieros.</p>
+      </div>
+      <div class="achieve reveal">
+        <div class="n">3</div>
+        <p>Organizaciones en sectores gubernamental y financiero donde apliqué tecnología para optimizar procesos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-wrapper" id="contacto">
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+
+  <div class="contact-glass-card reveal" id="contactCard">
+    <div class="floating-badge" data-i18n="contact.available">✨ Disponible para nuevos retos</div>
+
+    <span class="contact-tag" data-i18n="contact.label">CONTACTO</span>
+    <h2 data-i18n="contact.title">¿Tienes un proyecto o propuesta en mente?</h2>
+    <p data-i18n="contact.lead">Escríbeme y conversemos sobre cómo puedo ayudarte a construirlo — con estructura, buen código y atención al detalle.</p>
+
+    <div class="contact-actions">
+      <a href="mailto:maribenben254@gmail.com" class="btn-magic" id="emailBtn">
+        <span>maribenben254@gmail.com</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+
+      <button type="button" class="btn-copy" id="copyEmailBtn" title="Copiar correo" aria-label="Copiar correo">
+        <span data-i18n="contact.copy">📋 Copiar correo</span>
+      </button>
+    </div>
+    <small id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></small>
+  </div>
+</section>
+</main>
+
+<div class="modal-overlay" id="modal-proyecto" aria-hidden="true">
+  <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <button class="modal-cerrar" id="cerrar-modal" type="button" aria-label="Cerrar">&times;</button>
+    <span class="badge-rosa" id="modal-categoria">Categoría</span>
+    <h3 class="modal-titulo" id="modal-titulo">Título del Proyecto</h3>
+    <p class="modal-descripcion" id="modal-descripcion"></p>
+    <div class="modal-stack" id="modal-stack"></div>
+    <div class="modal-acciones">
+      <a href="#" target="_blank" rel="noopener noreferrer" class="btn-repo" id="modal-repo">Ver Repositorio en GitHub ↗</a>
+    </div>
+    <div class="modal-galeria-bloque">
+      <h4>Capturas y vista previa del programa</h4>
+      <div class="modal-galeria-grid" id="modal-galeria"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#inicio" class="logo">María Bencomo</a>
+        <p class="footer-description" data-i18n="footer.role">Desarrolladora de Software · Estudiante de Ingeniería Informática</p>
+      </div>
+      <div class="foot-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#datos">Datos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#ia">IA</a>
+        <a href="#certificados">Certificados</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 María de los Ángeles. Todos los derechos reservados.</span>
+      <span>Diseñado con estructura, pasion y mucha comida grasosa.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
